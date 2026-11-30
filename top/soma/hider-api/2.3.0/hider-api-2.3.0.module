@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "top.soma",
+    "module": "hider-api",
+    "version": "2.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "hider-api-2.3.0.jar",
+          "url": "hider-api-2.3.0.jar",
+          "size": 37258,
+          "sha512": "2917e5e5b0bef78df0d865c493bd7453e7270f463d1be8b77c705d2dc4fb975ba0886c0f56f37740b0b6a9c7f2a04f9a5b5f95f5d5dec1caed36b0715562140b",
+          "sha256": "0dc1b0d3aa748a53d1677001f5d1fea3234620f5ac5d2666e18fef8793e79b49",
+          "sha1": "5221818c98aeaef0c2bd100e14b5b856f74bc5b5",
+          "md5": "621e068623f9d01ef9357e94278bdcae"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "hider-api-2.3.0.jar",
+          "url": "hider-api-2.3.0.jar",
+          "size": 37258,
+          "sha512": "2917e5e5b0bef78df0d865c493bd7453e7270f463d1be8b77c705d2dc4fb975ba0886c0f56f37740b0b6a9c7f2a04f9a5b5f95f5d5dec1caed36b0715562140b",
+          "sha256": "0dc1b0d3aa748a53d1677001f5d1fea3234620f5ac5d2666e18fef8793e79b49",
+          "sha1": "5221818c98aeaef0c2bd100e14b5b856f74bc5b5",
+          "md5": "621e068623f9d01ef9357e94278bdcae"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "hider-api-2.3.0-sources.jar",
+          "url": "hider-api-2.3.0-sources.jar",
+          "size": 24149,
+          "sha512": "d03bae18c2a1d9bb8af237816e3502f257bef4fcf601e72d206e48eba77b1d99dc0442a237e3d0688b14cefc85866b0162f1d78aa14cb4798f79a6a76cb9076e",
+          "sha256": "647465269f85c18caa742761462729e7b094eef08c091028ac4575055a600572",
+          "sha1": "709878ef8dda63a5d5558466e37eefccf9f42f3e",
+          "md5": "06085759d38a026db8400a4cc782dce2"
+        }
+      ]
+    }
+  ]
+}
